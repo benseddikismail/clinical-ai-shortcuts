@@ -1,0 +1,8 @@
+data/raw/
+data/features/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+results/*.log
+results/tables/*_analysis_log.txt
