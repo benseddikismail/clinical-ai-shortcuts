@@ -314,8 +314,6 @@ The full tables are in [`results/tables/mlp/`](results/tables/mlp/).
 * **Frozen encoder; linear and shallow heads.** With a linear head, DRD-dir's advantage over confidence comes mostly from *direction*. Fine-tuned, end-to-end models are untested.
 * **Label process.** Labels mix biopsy-proven and consensus diagnoses. No claims are made about clinician behaviour or patient outcomes.
 
-**A bug, on record.** pandas ≥ 3 keeps NaN as missing under `astype(str)`. In the first run, undocumented patients' ancestry was therefore encoded as "OTHER", so masked and naturally undocumented records differed slightly. A sanity test caught it, and all results above use the corrected encoding. The correction made the shortcut effect *stronger*: minimal-intake sensitivity went from 0.38 to 0.25.
-
 ---
 
 ## 7. Future work
