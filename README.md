@@ -49,14 +49,7 @@ The project grew out of a set of open questions in recent work on clinical AI re
 
 **The gap.** A multimodal model can be **confidently wrong because of how the chart was documented**. Uncertainty-based abstention is structurally blind to this failure mode.
 
-**Why I changed the original plan.** The project started as a proposal (*C-MIR*, [docs/CMIR_Multimodal_Reliability_Proposal.md](docs/CMIR_Multimodal_Reliability_Proposal.md)) to *inject* artificial frames and record tokens as shortcuts. While auditing PAD-UFES-20, the dataset that proposal chose, I found a **real, naturally occurring** shortcut. That is stronger evidence and a finding in its own right. I kept the proposal's rigor:
-* patient-grouped cross-fitting;
-* the "with vs. without intervention features" ablation;
-* a held-out intervention family;
-* a sham control;
-* explicit statements of what is identified.
-
-The full positioning and design rationale are in [docs/RESEARCH_DESIGN.md](docs/RESEARCH_DESIGN.md). It was written *before* the experiments and left unchanged as a record of the predictions.
+**Why I changed the original plan.** The project started as a proposal (*C-MIR*, [docs/CMIR_Multimodal_Reliability_Proposal.md](docs/CMIR_Multimodal_Reliability_Proposal.md)) to *inject* artificial frames and record tokens as shortcuts. While auditing PAD-UFES-20, the dataset that proposal chose, I found a **real, naturally occurring** shortcut. That is stronger evidence and a finding in its own right.
 
 ---
 
