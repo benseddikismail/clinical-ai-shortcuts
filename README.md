@@ -325,7 +325,6 @@ The full tables are in [`results/tables/mlp/`](results/tables/mlp/).
    * State an excess-risk bound: under a reference documentation policy, the naive model's excess risk is controlled by reliance × the change in the documentation–outcome association.
 4. **Nonlinear and fine-tuned models.** Fine-tune the image encoder end-to-end, where DRD can capture interactions that confidence cannot. Make donor matching robust to secondary cues, e.g. match on image embeddings or on fields that do not depend on documentation.
 5. **Clinician study.** Use a randomized vignette design to test whether a *reason-bearing* abstention ("this AI call depends on how the chart was filled in") avoids the false-negative increase that plain abstention causes.
-6. **Paper.** The audit plus the method suit CHIL / MLHC / ML4H. With the chest X-ray replication and a clinician study, it would suit npj Digital Medicine or JAMIA.
 
 ---
 
